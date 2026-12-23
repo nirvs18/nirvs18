@@ -12,6 +12,7 @@
 	<meta property="og:url" content="https://nirvs18.github.io/nirvs18/">
 	<meta property="og:image" content="https://nirvs18.github.io/nirvs18/img/background.png">
 	<meta name="theme-color" content="#14161c">
+	<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231F51FF'/%3E%3Ctext x='32' y='43' font-family='Arial' font-size='30' font-weight='700' text-anchor='middle' fill='%23fff'%3EIN%3C/text%3E%3C/svg%3E">
 
 	<!---custom css link---->
 	<link rel="stylesheet" type="text/css" href="css/style.css">
@@ -147,7 +148,7 @@
 
 			<div class="portfolio-content">
 				<div class="row" data-category="2d">
-					<img src="img/project1.png" alt="VAPOGIRL — 2D digital illustration" loading="lazy">
+					<img src="img/project1.png" alt="VAPOGIRL — 2D digital illustration">
 					<div class="layer">
 						<h3>VAPOGIRL</h3>
 						<p>2D Artwork</p>
@@ -155,7 +156,7 @@
 				</div>
 
 				<div class="row" data-category="2d">
-					<img src="img/project2.png" alt="OCTOSPACE — 2D digital illustration" loading="lazy">
+					<img src="img/project2.png" alt="OCTOSPACE — 2D digital illustration">
 					<div class="layer">
 						<h3>OCTOSPACE</h3>
 						<p>2D Artwork</p>
@@ -163,7 +164,7 @@
 				</div>
 
 				<div class="row" data-category="2d">
-					<img src="img/project3.png" alt="MAYHEM — 2D digital illustration" loading="lazy">
+					<img src="img/project3.png" alt="MAYHEM — 2D digital illustration">
 					<div class="layer">
 						<h3>MAYHEM</h3>
 						<p>2D Artwork</p>
@@ -171,7 +172,7 @@
 				</div>
 
 				<div class="row" data-category="3d">
-					<img src="img/project4.png" alt="CROCO — 3D character model" loading="lazy">
+					<img src="img/project4.png" alt="CROCO — 3D character model">
 					<div class="layer">
 						<h3>CROCO</h3>
 						<p>3D Artwork</p>
@@ -179,7 +180,7 @@
 				</div>
 
 				<div class="row" data-category="3d">
-					<img src="img/project5.png" alt="GUNDAM — 3D model" loading="lazy">
+					<img src="img/project5.png" alt="GUNDAM — 3D model">
 					<div class="layer">
 						<h3>GUNDAM</h3>
 						<p>3D Artwork</p>
@@ -187,7 +188,7 @@
 				</div>
 
 				<div class="row" data-category="3d">
-					<img src="img/project6.png" alt="ROBO — 3D robot model" loading="lazy">
+					<img src="img/project6.png" alt="ROBO — 3D robot model">
 					<div class="layer">
 						<h3>ROBO</h3>
 						<p>3D Artwork</p>
@@ -288,6 +289,9 @@
 					current = section.id;
 				}
 			});
+			if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2) {
+				current = sections[sections.length - 1].id;
+			}
 			navLinks.forEach(function (link) {
 				link.classList.toggle('active', link.getAttribute('href') === '#' + current);
 			});
