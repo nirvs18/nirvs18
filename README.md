@@ -1,46 +1,47 @@
-# Hi, I'm Irvin Nava 👋
+# Nirvs | Irvin Nava
 
-**3D Artist & Graphic Designer → AI Data Annotation & LLM Evaluation**
+**Graphic Artist + 3D Artist** · Naga City, Camarines Sur, Philippines
 
-I'm a Digital Animation Technology graduate from the Philippines, building a career in AI data annotation and LLM evaluation. My background in 3D art and design taught me the habits that matter in training-data work: careful visual attention, strict guideline-following, consistency across an entire dataset, and an eye for edge cases.
+🌐 **Portfolio:** [nirvs18.github.io/nirvs18](https://nirvs18.github.io/nirvs18/)  
+✉️ **Contact:** [nirvs18@gmail.com](mailto:nirvs18@gmail.com)  
+💼 **LinkedIn:** [linkedin.com/in/irvinava18](https://www.linkedin.com/in/irvinava18/)  
+📧 **Other email:** [18.irvinava@gmail.com](mailto:18.irvinava@gmail.com)
 
-🌐 **Portfolio:** [nirvs18.github.io/nirvs18](https://nirvs18.github.io/nirvs18/)
-💼 **LinkedIn:** [linkedin.com/in/irvinava18](https://www.linkedin.com/in/irvinava18/)
-📧 **Email:** [18.irvinava@gmail.com](mailto:18.irvinava@gmail.com)
-
----
-
-## What I work with
-
-- 🤖 **AI data annotation** — image & object annotation, computer vision, data labeling, data quality & QA
-- 🧠 **LLM** — prompt engineering and model evaluation (learning in public)
-- 🎨 **Design** — 3D animation, 3D modeling, graphic design
-
-## Certifications
-
-- **Annotate and Analyze Objects for Vision** — Coursera (ansrsource), issued July 2026
-  Credential ID: `NHHKS8B8U8YWJ` · [Verify credential](https://www.coursera.org/account/accomplishments/verify/NHHKS8B8U8YWJ)
-
-## Currently learning
-
-- Generative AI for Everyone — DeepLearning.AI
-- Prompt Engineering for ChatGPT — Vanderbilt University
-- Training AI with Humans — Johns Hopkins University
-- Generative AI with Large Language Models — DeepLearning.AI & AWS
-
-## Projects
-
-- 🔄 **Image Annotation Mini-Dataset** *(in progress)* — labeling 100–200 images with a written annotation guideline and a QA pass. Files and report will be published in this repo once complete.
-
-## Experience
-
-- **3D Artist (Internship)** — Lamina Studio · Feb 2025 – Jun 2025 · Remote
-- **B.S. Digital Animation Technology** — Bicol State College of Applied Sciences and Technology (BISCAST), 2021–2025
+> This GitHub Pages site is a recreation of my original Framer portfolio ([nirvs3301.framer.website](https://nirvs3301.framer.website/)), rebuilt with plain HTML, CSS and JavaScript.
 
 ---
 
-### A look at my artwork
+## About
 
-![3D artwork by Irvin Nava](img/project4.png)
+I'm Irvin Nava (Nirvs), an innovative graphic designer and digital artist in the Philippines. My passion for minimalist aesthetics, elegant typography, intuitive design and creating 3D is evident in my work.
 
-<sub>2D/3D artwork — see the full gallery on my [portfolio site](https://nirvs18.github.io/nirvs18/).</sub>
+As a kid, I often devised imaginative ways to create cartoon characters. Since then, I have improved my drawing abilities until I reached high school, when I discovered I could create specific designs and posters. During my time in college, we were taught how to create three-dimensional models, and my area of expertise is animation.
+
+## Services
+
+- T-Shirt Design
+- Poster and Banner Design
+- Infographics
+- 3D Animation
+
+## Software & Tools
+
+| Tool | Type | Level |
+| --- | --- | --- |
+| Adobe Photoshop | Design Tool | 90 |
+| Adobe Substance Painter | Texturing Tool | 85 |
+| Adobe Illustrator | Design Tool | 80 |
+| Adobe Premiere Pro | Video Editing Tool | 90 |
+| Autodesk Maya | 3D Software | 95 |
+
+## Also building: AI Data Annotation & LLM Evaluation
+
+- **Certification:** Annotate and Analyze Objects for Vision — Coursera (ansrsource), 2026 · Credential ID `NHHKS8B8U8YWJ`
+- **Skills:** Data Annotation, Image Annotation, Computer Vision, Data Labeling, Data Quality & QA, LLM Evaluation, Prompt Engineering
+- **Currently learning:** Generative AI for Everyone (DeepLearning.AI), Prompt Engineering for ChatGPT (Vanderbilt), Training AI with Humans (Johns Hopkins), Generative AI with Large Language Models (DeepLearning.AI & AWS)
+
+## Featured artwork
+
+![Black and white collage of illustrated portraits](assets/img/art-bw-women.jpg)
+
+<sub>2D and 3D artwork — see the full gallery on the [portfolio site](https://nirvs18.github.io/nirvs18/).</sub>
