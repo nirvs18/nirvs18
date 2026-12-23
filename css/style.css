@@ -731,6 +731,14 @@ a.contact-card:hover {
 	}
 }
 
+/* Show artwork captions on touch devices that have no hover state */
+@media (hover: none) {
+	.layer {
+		opacity: 1;
+		background: linear-gradient(180deg, rgba(10, 12, 18, 0) 45%, rgba(8, 10, 16, 0.85) 100%);
+	}
+}
+
 @media (prefers-reduced-motion: reduce) {
 	html {
 		scroll-behavior: auto;
